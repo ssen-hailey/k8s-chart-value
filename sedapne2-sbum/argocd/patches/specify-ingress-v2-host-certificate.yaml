@@ -6,9 +6,9 @@
 # Add hostname annotation for changing domain
 - op: add
   path: /metadata/annotations/external-dns.alpha.kubernetes.io~1hostname
-  value: argocd.devart.tv
+  value: argocd.se.terraform.devart.tv
 
 # Replace the host for changing domain
 - op: replace
   path: /spec/rules/0/host
-  value: argocd.devart.tv
+  value: argocd.se.terraform.devart.tv

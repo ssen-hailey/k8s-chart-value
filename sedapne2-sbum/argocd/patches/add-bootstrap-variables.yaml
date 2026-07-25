@@ -2,15 +2,15 @@
   path: /spec/source/helm
   value:
     values: |
-      clusterName: eksdapne2-rqsj
-      accountId: "816736805842"
-      vpcName: eksd_apnortheast2
+      clusterName: sedapne2-sbum
+      accountId: "680463082671"
+      vpcName:  vpc-sed_apnortheast2
       awsRegion: ap-northeast-2
       clusterEndpoint: https://8EEE87F9390A91B3C8BD25E215934531.gr7.ap-northeast-2.eks.amazonaws.com
       loadBalancerControllerlogLevel: info
-      repoURL: https://github.com/DevopsArtFactory/k8s-chart-value
+      repoURL: https://github.com/ssen-hailey/k8s-chart-value
       targetRevision: main
-      ingressACM: arn:aws:acm:ap-northeast-2:816736805842:certificate/87a9d99f-8f13-4c3e-b2be-4aef201c0e68
+      ingressACM: arn:aws:acm:ap-northeast-2:680463082671:certificate/464ee562-e62b-4f66-9856-008ca950f023
       alb_controller:
         nodeAffinity:
           key: capacity_type
@@ -28,7 +28,7 @@
         replicas: 1
         enable_drift: true
         enable_spotToSpotConsolidation: true
-        queueURL: https://sqs.ap-northeast-2.amazonaws.com/816736805842/eksdapne2-rqsj-aws-node-termination-handler-queue
+        queueURL: https://sqs.ap-northeast-2.amazonaws.com/680463082671/sedapne2-sbum-aws-node-termination-handler-queue
         nodeAffinity:
           key: capacity_type
           value: cpu_on_demand
