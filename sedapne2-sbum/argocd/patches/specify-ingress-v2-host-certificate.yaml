@@ -1,0 +1,14 @@
+# Add alb certificate annotation for changing domain
+- op: add
+  path: /metadata/annotations/alb.ingress.kubernetes.io~1certificate-arn
+  value: arn:aws:acm:ap-northeast-2:680463082671:certificate/464ee562-e62b-4f66-9856-008ca950f023
+
+# Add hostname annotation for changing domain
+- op: add
+  path: /metadata/annotations/external-dns.alpha.kubernetes.io~1hostname
+  value: argocd.devart.tv
+
+# Replace the host for changing domain
+- op: replace
+  path: /spec/rules/0/host
+  value: argocd.devart.tv
